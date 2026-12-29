@@ -1,0 +1,17 @@
+{
+  "name": "Lilly Pet Tracker",
+  "short_name": "Lilly",
+  "description": "Species-aware care tracker for dogs and cats.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#12704a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
